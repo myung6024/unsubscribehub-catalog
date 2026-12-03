@@ -30,7 +30,7 @@
           "url": "https://support.google.com/googleplay/answer/7018481?co=GENIE.Platform%3DAndroid&hl=en"
         }
       ],
-      "notes": "In the Play Store app, open your profile menu, then Payments & subscriptions, then Subscriptions. If the subscription is missing, switch to the Google Account shown on your receipt or check which company billed you. Removing an app leaves its subscription active."
+      "notes": "Open the Google Play subscriptions list, select the subscription, then choose Cancel subscription and finish the on-screen steps. In the Play Store app, open your profile menu, then Payments & subscriptions, then Subscriptions. Emailing UnsubHub does not cancel a subscription or charge. If the subscription is missing, switch to the Google Account shown on your receipt or check which company billed you. Removing an app leaves its subscription active. A refund for a past charge requires a separate request."
     },
     {
       "serviceName": "Apple Subscriptions",
