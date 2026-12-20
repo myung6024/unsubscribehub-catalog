@@ -35,6 +35,46 @@
       "notes": "[해지 경로]\n사이트 이동하기를 누르면 Google Play 정기 결제 목록이 열립니다. 결제에 사용한 Google 계정으로 로그인한 뒤, 취소할 구독을 선택하고 정기 결제 취소를 눌러 화면의 안내를 완료하세요. Play 스토어 앱에서는 프로필 사진 > 결제 및 정기 결제 > 정기 결제에서 확인할 수 있습니다.\n\n[참고]\n- 해지링크에 메일을 보내도 구독이나 결제가 취소되지 않습니다.\n- Google Play에서 결제한 구독만 표시됩니다. 다른 결제처에서 구매한 구독은 해당 서비스나 결제처에서 해지해야 합니다.\n- 구독이 보이지 않으면 결제에 사용한 다른 Google 계정으로 전환해 확인하세요.\n- 앱을 삭제해도 정기 결제는 취소되지 않습니다.\n- 정기 결제 취소와 이미 청구된 금액의 환불은 별도 절차입니다.\n- 취소 후에도 이미 결제한 기간 동안은 계속 이용할 수 있습니다."
     },
     {
+      "serviceName": "모아 (MOA)",
+      "category": "스트리밍",
+      "description": "Google Play에서 결제한 아시아 콘텐츠 스트리밍 서비스 모아의 정기 결제를 취소할 수 있어요.",
+      "aliases": [
+        "모아",
+        "MOA",
+        "모아플레이",
+        "모아 이용권",
+        "모아 구독",
+        "MOA Play"
+      ],
+      "links": [
+        {
+          "kind": "subscription",
+          "url": "https://play.google.com/store/account/subscriptions"
+        }
+      ],
+      "androidPackage": "kr.co.asian.moa",
+      "openMode": "both",
+      "steps": [
+        "Google Play 정기 결제 목록 열기",
+        "결제한 Google 계정 확인",
+        "MOA (모아) 선택",
+        "정기 결제 취소 선택",
+        "화면 안내에 따라 취소 완료"
+      ],
+      "sourceLinks": [
+        {
+          "title": "Google Play 고객센터 - 정기 결제 취소, 일시중지, 변경하기",
+          "url": "https://support.google.com/googleplay/answer/7018481?hl=ko"
+        },
+        {
+          "title": "Google Play - MOA (모아) 앱 정보 및 고객지원",
+          "url": "https://play.google.com/store/apps/details?id=kr.co.asian.moa&hl=ko"
+        }
+      ],
+      "noteTitle": "해지 경로",
+      "notes": "[해지 경로]\nGoogle Play에서 모아 이용권을 결제했다면 Play 스토어에서 프로필 사진 > 결제 및 정기 결제 > 정기 결제를 여세요. MOA (모아)를 선택하고 정기 결제 취소를 누른 뒤 화면 안내를 따르세요.\n\n[참고]\n- 사이트 이동하기를 누르면 Google Play 전체 정기 결제 목록이 열립니다. 모아가 보이지 않으면 결제한 Google 계정이 맞는지 확인하세요.\n- 모아 웹사이트나 다른 앱 마켓에서 결제했다면 해당 결제처에서 해지하세요.\n- 앱을 삭제해도 구독은 취소되지 않습니다. 인앱 구독은 회원 탈퇴 전에 먼저 해지하세요."
+    },
+    {
       "serviceName": "CleanX",
       "category": "생산성",
       "description": "CleanX의 Google Play 정기 결제를 확인하고 취소할 수 있어요.",
